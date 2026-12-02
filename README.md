@@ -11,6 +11,7 @@ Author: Oscar Mejia
 ├── src/ui.py          # CustomTkinter interface (modern dark/light UI)
 ├── src/fourier.py     # Edge extraction, Fourier series, GIF generation
 ├── src/config.py      # Paths and defaults
+├── docs/CALCULATION.md # How the Fourier calculation works
 ├── assets/Tesla.png   # Sample image
 ├── requirements.txt
 └── README.txt         # Usage notes (shown inside the app)
@@ -35,3 +36,7 @@ python src/interface.py
 ```
 
 See `README.txt` for the step-by-step usage.
+
+## How it works
+
+See [docs/CALCULATION.md](docs/CALCULATION.md) for the math and the pipeline (edge extraction, curve ordering, Fourier coefficients, frame rendering).
