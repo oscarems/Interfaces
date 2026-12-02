@@ -46,7 +46,7 @@ import imageio as io
 import glob
 import moviepy.editor as mpy
 from IPython.display import IFrame
-from IPython.core.display import display
+from IPython.display import display
 
 # Global variables used in the code
 bg_color = []
