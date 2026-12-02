@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Generated output
+Frames/
+movie.gif
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
