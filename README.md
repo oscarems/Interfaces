@@ -1,13 +1,16 @@
 # Fourier Series GIF Interface
 
-Tkinter interface that generates a GIF animation of an image's borders using Fourier Series.
+CustomTkinter interface (modern dark/light UI) that generates a GIF animation of an image's borders using Fourier Series.
 Author: Oscar Mejia
 
 ## Structure
 
 ```
 .
-├── src/interface.py   # Application
+├── src/interface.py   # Entry point
+├── src/ui.py          # CustomTkinter interface (modern dark/light UI)
+├── src/fourier.py     # Edge extraction, Fourier series, GIF generation
+├── src/config.py      # Paths and defaults
 ├── assets/Tesla.png   # Sample image
 ├── requirements.txt
 └── README.txt         # Usage notes (shown inside the app)
@@ -25,7 +28,7 @@ Linux/macOS: `source .venv/bin/activate`
 
 ## Run
 
-Run from the repository root (the app reads `README.txt` and writes `Frames/` and `movie.gif` relative to the current directory):
+Run from the repository root (the app reads `README.txt` and writes `Frames/` and `movie.gif` in the repo root):
 
 ```
 python src/interface.py

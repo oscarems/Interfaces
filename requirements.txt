@@ -7,5 +7,4 @@ scikit-image
 imageio
 moviepy<2
 opencv-python
-ipywidgets
-ipython
+customtkinter
